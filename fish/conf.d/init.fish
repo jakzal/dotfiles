@@ -5,6 +5,8 @@ contains /opt/homebrew/opt/gnu-sed/libexec/gnubin $fish_user_paths; or set -g fi
 
 alias uuid="curl -s -k https://www.uuidgenerator.net/api/version7"
 alias phpqa="docker run -it --rm -v (pwd):/project -w /project jakzal/phpqa:alpine"
+alias vi=/opt/homebrew/bin/nvim
+alias vim=/opt/homebrew/bin/nvim
 
 set -g -x MAVEN_OPTS "-Djansi.force=true" 
 
