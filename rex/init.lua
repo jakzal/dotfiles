@@ -64,3 +64,15 @@ rex.bind("scroll/c", "then_copy_mode")
 rex.bind("scroll/esc", "client.mode.exit_all")
 rex.bind("scroll/q", "client.mode.exit_all")
 
+rex.action{
+  name  = "then_search",
+  title = "Enter copy mode and start a search",
+  args  = { direction = "string" },
+  run   = function(ctx, args)
+    rex.client.queue("pane.copy_mode.enter")
+    rex.client.queue("pane.copy_mode.search", { direction = args.direction })
+  end,
+}
+rex.bind("scroll//", "then_search", { direction = "forward" })
+rex.bind("scroll/shift+/", "then_search", { direction = "backward" })
+
