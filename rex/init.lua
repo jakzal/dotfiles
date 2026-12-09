@@ -3,8 +3,6 @@
 -- ---------------------------------------------------------------------------
 -- tmux (~/.tmux.conf): prefix ctrl+a
 -- ---------------------------------------------------------------------------
--- Rex's default cmd+p (the sessions/tabs/panes tree) was doing nothing; bind it explicitly.
-rex.bind("cmd+p", "pane.go_to") -- Go to Anything…
 rex.bind("ctrl+a>j", "pane.focus", { direction = "down" })
 rex.bind("ctrl+a>k", "pane.focus", { direction = "up" })
 rex.bind("ctrl+a>h", "pane.focus", { direction = "left" })
